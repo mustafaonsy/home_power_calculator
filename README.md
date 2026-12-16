@@ -106,4 +106,4 @@ For the whole home:
 
 ## Author
 
-Electrical power engineer building tools for power and IoT automation.
+Moustafa Onsy | Electrical Power Engineer
